@@ -5743,7 +5743,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "open-shmup-engine@workspace:engine"
   dependencies:
-    wasm-pack: "npm:0.15.1"
+    wasm-pack: "npm:0.15.2"
   languageName: unknown
   linkType: soft
 
@@ -7935,14 +7935,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"wasm-pack@npm:0.15.1":
-  version: 0.15.1
-  resolution: "wasm-pack@npm:0.15.1"
+"wasm-pack@npm:0.15.2":
+  version: 0.15.2
+  resolution: "wasm-pack@npm:0.15.2"
   dependencies:
     tar: "npm:^7.5.3"
   bin:
     wasm-pack: run.js
-  checksum: 10c0/1efd112f7ca625b59010b7cf160a93f646bc2c47921b9d8dc5c711a889214c4f8986806ef5680eb4a799b93a911df5423fb330ec0e1dc47e8e68d6aa79ea7537
+  checksum: 10c0/b7a913b855e7c95a7dec3b5d11e0b41107e3bf4cc50186e46e6868e11cbbfdd83f07ca20ade288a109c937fa13c2d5e1b6344d005a4ee7ee42afff0d8a63f6be
   languageName: node
   linkType: hard
 
